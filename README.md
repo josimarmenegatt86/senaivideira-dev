@@ -46,6 +46,6 @@ Os repositórios seguem um padrão de nome que indica o período e a
 proposta do projeto:
 
 ```text
-2026-2-mundo-senai-esteira-rfid
-2026-2-poo-sistema-biblioteca
-2026-1-redes-projeto-vlan
+2026-AI-Triagem4.0
+2026-TEC-GTATECH
+....
