@@ -45,7 +45,5 @@ de mercado, versionamento de código e trabalho em equipe.
 Os repositórios seguem um padrão de nome que indica o período e a
 proposta do projeto:
 
-```text
-[2026-TEC-GTATech](https://github.com/senaivideira-dev/2026-TEC-GTATech) — Projeto da turma técnica.
-2026-TEC-GTATECH
-....
+* `2026-AI-Triagem4.0`
+* [`2026-TEC-GTATech`](https://github.com/senaivideira-dev/2026-TEC-GTATech)
